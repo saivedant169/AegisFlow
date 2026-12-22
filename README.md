@@ -97,7 +97,7 @@ go install github.com/saivedant169/AegisFlow/cmd/aegisflow@v0.9.0
 go install github.com/saivedant169/AegisFlow/cmd/aegisctl@v0.9.0
 ```
 
-Source builds require Go 1.26.12 or later.
+Source builds require Go 1.27.5 or later.
 
 ### Container
 

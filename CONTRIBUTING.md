@@ -16,7 +16,7 @@ Thank you for your interest in contributing to AegisFlow. This document provides
 ## Development Setup
 
 ```bash
-# Install Go 1.26.12 or later
+# Install Go 1.27.5 or later
 brew install go
 
 # Build

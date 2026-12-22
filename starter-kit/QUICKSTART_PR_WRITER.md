@@ -9,7 +9,7 @@
 - Verify the evidence chain
 
 ## Prerequisites
-- Go 1.26.12+
+- Go 1.27.5+
 - Node.js
 - `jq` and `curl`
 - Claude Code (or any MCP-compatible agent)

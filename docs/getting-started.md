@@ -2,7 +2,7 @@
 
 ## Prerequisites
 
-- Go 1.26.12+ (for building from source)
+- Go 1.27.5+ (for building from source)
 - Docker and Docker Compose (for containerized deployment)
 
 ## Quick Start
