@@ -11,7 +11,7 @@ AegisFlow is a local-first policy gateway for AI coding agents, written in Go an
 - Repo: https://github.com/saivedant169/AegisFlow
 - License: Apache-2.0
 - Module: `github.com/saivedant169/AegisFlow`
-- Go: `go 1.26.10` in `go.mod` (needs 1.26.12, see Current state)
+- Go: `go 1.26.12` in `go.mod`; container images build with `golang:1.27.5-alpine`
 - First commit: 2026-03-24 (`982becd`, "Initial release: AegisFlow v0.1.0")
 - Maintainer and sole code owner: @saivedant169 (`.github/CODEOWNERS`)
 
@@ -19,8 +19,7 @@ AegisFlow is a local-first policy gateway for AI coding agents, written in Go an
 
 - Latest published release: v0.9.0 (2026-08-18).
 - v0.9.1 is prepared but not published. It is a corrective release: MCP identity binding, optional SQLite persistence, credential issuance disabled (`credentials.enabled: true` is rejected at load). See `docs/releases/v0.9.1.md` and `docs/releases/corrective-candidate.md`. `main` already carries the candidate behavior, so it differs from what v0.9.0 docs describe.
-- CI is blocked by Go advisories. As of 2026-12-22 `govulncheck` reports GO-2026-6859, 7037, 7039, 7049, 7051 and 7052 (net/http, mime/multipart, golang.org/x/net). Fix: Go 1.26.12 (in `go.mod`, the Dockerfiles, and CONTRIBUTING) and `golang.org/x/net` v0.64.0. Every new PR fails the `test` job until that lands. Prior Go bumps for reference: #160, #169.
-- Open PRs: Dependabot #180 (docker), #181 (go-runtime), #182 (actions). All three fail only because of the advisory above. Land the Go bump first, update-branch each one, wait for green, then review and merge.
+- Go security bumps follow the same pattern each time: `go.mod`, the three Dockerfiles, the Go version in docs and `starter-kit/install.sh`, plus a CHANGELOG line. Examples: #160, #169.
 
 ## Layout
 
