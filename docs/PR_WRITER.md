@@ -26,7 +26,7 @@ Approval applies to one exact action. Request ID and timestamp may change during
 
 ## Run starter kit
 
-Prerequisites: Go 1.27.5 or later, Node.js, `curl`, and `jq`.
+Prerequisites: Go 1.26.12 or later, Node.js, `curl`, and `jq`.
 
 ```bash
 git clone https://github.com/saivedant169/AegisFlow.git

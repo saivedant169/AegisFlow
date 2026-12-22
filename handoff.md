@@ -11,7 +11,7 @@ AegisFlow is a local-first policy gateway for AI coding agents, written in Go an
 - Repo: https://github.com/saivedant169/AegisFlow
 - License: Apache-2.0
 - Module: `github.com/saivedant169/AegisFlow`
-- Go: `go 1.27.5` in `go.mod`; container images build with `golang:1.27.5-alpine`
+- Go: `go 1.26.12` in `go.mod`; container images build with `golang:1.27.5-alpine`
 - First commit: 2026-03-24 (`982becd`, "Initial release: AegisFlow v0.1.0")
 - Maintainer and sole code owner: @saivedant169 (`.github/CODEOWNERS`)
 
